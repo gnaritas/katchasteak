@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /open
+Disallow: /pixel.gif
+
+Sitemap: https://katchasteak-demo.up.railway.app/sitemap.xml

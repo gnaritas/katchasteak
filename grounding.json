@@ -1,0 +1,32 @@
+{
+  "site": "katchasteak",
+  "captured": "2026-11-30",
+  "email": "info@katchasteak.com",
+  "email_provenance": "Self-published on the brand's own Facebook Page intro block (logged-out m.facebook.com/katchasteak render this card run 2026-11-30, 4 occurrences); source URL https://www.facebook.com/katchasteak. Domain katchasteak.com has Google Workspace MX (aspmx.l.google.com) — address live.",
+  "phone": null,
+  "phone_provenance": "No phone published on FB page intro (m.facebook render 2026-11-30, zero phone-shaped strings) or press; site prints none.",
+  "address": "1324 Portage Street, Kalamazoo, MI 49001",
+  "geo": {
+    "lat": 42.2784028,
+    "lon": -85.5700639,
+    "source": "OSM Nominatim house-level match for '1324, Portage Street, Kalamazoo, Kalamazoo County, Michigan, 49001' (queried 2026-11-30 this run)"
+  },
+  "hours_display": "Planned hours from the owners' June 2026 Second Wave interview: Tue-Thu 11 a.m.-9 p.m., Fri-Sat 11 a.m.-3 a.m.; opening slipped from the targeted late-July/early-August to Dec 11, so site copy presents them as shared-planned, to be confirmed before opening.",
+  "claims": [
+    {"fact": "First permanent location at 1324 Portage Street, Kalamazoo (Edison/Washington Square area near downtown)", "source": "Second Wave Media 2026-06-11 (full article, re-read 2026-11-30); MLive Kalamazoo Nov 2026 openings roundup; FB Page intro '1324 Portage St | Kalamazoo, MI'"},
+    {"fact": "Grand opening Friday, December 11, 2026", "source": "MLive Nov 2 2026 roundup ('grand opening scheduled for Dec. 11'); FB Page intro 'GRAND OPENING | DEC 11' (m.facebook render 2026-11-30). Day-of-week Friday computed from calendar."},
+    {"fact": "Cheesesteak options: beef, chicken, salmon, lamb, vegan", "source": "FB Page intro tokens 'vegan'/'lamb' (m.facebook render 2026-11-30, 4 each); Second Wave photo caption 'options, including beef, chicken, salmon, and vegan options'; card scan evidence"},
+    {"fact": "Will sell hoagies, Tastykake snack foods, Herr's potato chips, Italian water ice products", "source": "Second Wave 2026-06-11 (explicit list, incl. 'a sweet, fruit-flavored, semi-frozen treat' gloss for water ice)"},
+    {"fact": "Founders: chef Khalil Benn (executive chef, part-owner; Chester, Pa. native; relocated to Kalamazoo August 2025) and Stanley Steppes", "source": "Second Wave 2026-06-11"},
+    {"fact": "Pop-up operating at events/special gatherings since August 2025", "source": "Second Wave 2026-06-11"},
+    {"fact": "Space: refurbishing former Soul Devine eatery, ~3,900 sq ft, using about half; seating up to 30 diners; balance may host small gatherings; ~6 workers expected", "source": "Second Wave 2026-06-11"},
+    {"fact": "Founders also operate Phence & Post Catering (upscale Southern cuisine)", "source": "Second Wave 2026-06-11"},
+    {"fact": "Quotes: 'It gives us our own identity.' / 'It gives us a home for customers...' (Benn); 'We want to take Katcha Steak and become a national brand' (Steppes)", "source": "Second Wave 2026-06-11 verbatim quotes"},
+    {"fact": "Tagline 'Made Bold. Served Fresh'", "source": "FB Page intro (m.facebook.com/katchasteak logged-out render 2026-11-30, 9 occurrences)"},
+    {"fact": "Now hiring for the opening team", "source": "FB hiring post Nov 25 2026 (card scan evidence)"},
+    {"fact": "Price range $ (affordable)", "source": "FB Page intro 'Page · Restaurant' + price range $ (card scan evidence 2026-11-30); site prints priceRange '$' in JSON-LD only, no prices on visible copy"},
+    {"fact": "Instagram handle @katchasteak ('Cheesesteaks & Hoagies')", "source": "instagram.com/katchasteak (SERP result 2026-11-30)"},
+    {"fact": "Planned hours Tue-Thu 11-9, Fri-Sat 11-3 a.m.", "source": "Second Wave 2026-06-11 (stated as expected before the Dec 11 slip); copy labels them planned/expected, JSON-LD omits openingHours"}
+  ],
+  "no_site_evidence": "Card t_0bea5ea7 evidence (scan 2026-11-30) + dispatch re-verify this run: katchasteak.com serves 17,103 B 'KatchaSteak — Coming Soon' placeholder (title checked, zero emails/mailto, zero menu/hours content; Google-Domains NS, Squarespace Domains registrar, reg 2025-05-11); katcha.com/.net parked landers (homonyms for generic word); katchasteak.net/.org/.shop/.co/.us + katchasteak-kalamazoo/katchasteakkalamazoo/katchasteakmenu/katchasteak-eats RDAP 404 or dig-empty; brand SERP 'KatchaSteak Kalamazoo website' = own coming-soon shell, FB, NowKalamazoo, Second Wave, Instagram — no live own-brand site at any spelling; GBP NOPID (no place card yet)."
+}
