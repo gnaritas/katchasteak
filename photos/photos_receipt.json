@@ -1,0 +1,48 @@
+{
+ "slug": "katchasteak",
+ "biz": "KatchaSteak",
+ "matched_name": "KatchaSteak",
+ "matched_addr": "1324 Portage Street, Kalamazoo, MI 49001",
+ "fid": "0x88179dc69d4f29b3:0x8adaf9363e468696",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:18:34-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 202766,
+   "w": 900,
+   "h": 675,
+   "sha256": "763f5264e966ba2a"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 224104,
+   "w": 900,
+   "h": 675,
+   "sha256": "66444f154aba9e76"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 66942,
+   "w": 900,
+   "h": 675,
+   "sha256": "90ed295a1fd47f46"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 143884,
+   "w": 900,
+   "h": 675,
+   "sha256": "e81fd0a209d674f7"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 143884,
+   "w": 900,
+   "h": 675,
+   "sha256": "e81fd0a209d674f7"
+  }
+ ],
+ "photos_available_on_listing": 6
+}

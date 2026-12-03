@@ -24,5 +24,6 @@
   "feed_id": "press-kalamazoo-mlive",
   "shop_tz": "America/Detroit",
   "email_source_url": "https://www.facebook.com/katchasteak",
+  "seat_card": "t_30802201",
   "staged_note": "built+deployed+swept 2026-11-30 on build card t_0bea5ea7; dispatch re-verify green; relay POST live-proven ok queued; pixel 200 image/gif; lane.db deploy recorded + export/verify IDENTICAL; sent 2026-11-30 from build card (recipient window open: ET 08:4x)"
 }
